@@ -4,7 +4,7 @@
  Programming Project 3
  
  Description: This program builds a simple game by importing different elements, 
-               using  both while and for loop and different fuctions returning its 
+               using  both while and for loop and different functions returning its 
                value to the main.
 
 Additions: material used: pygame documentation 
